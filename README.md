@@ -24,7 +24,7 @@ Neovim's [argument list](https://neovim.io/doc/user/editing.html#argument-list):
   "nvim-telescope/telescope.nvim",
   dependencies = {
     "nvim-lua/plenary.nvim",
-    "mueallan/nvim-telescope-arglist",
+    "muellan/nvim-telescope-arglist",
   },
   config = function()
     require("telescope").setup({
